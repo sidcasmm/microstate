@@ -1,10 +1,9 @@
 name: microstate
 description: A lightweight, reactive state management solution for Flutter applications with built-in history tracking, validation, debouncing, and throttling capabilities.
-version: 1.0.0
-homepage: https://github.com/yourusername/microstate
-repository: https://github.com/yourusername/microstate
-issue_tracker: https://github.com/yourusername/microstate/issues
-documentation: https://github.com/yourusername/microstate#readme
+version: 1.0.1
+homepage: https://github.com/sidcasmm
+repository: https://github.com/sidcasmm/microstate
+issue_tracker: https://github.com/sidcasmm/microstate/issues
 
 environment:
   sdk: ^3.7.2
