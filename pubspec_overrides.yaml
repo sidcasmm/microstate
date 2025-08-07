@@ -1,0 +1,10 @@
+# This file allows you to override dependencies in your pubspec.yaml with a
+# local copy of the dependency (for example, if you are working on a local
+# copy of the dependency).
+#
+# This file should be checked into version control.
+#
+# For information on the format, see https://dart.dev/tools/pub/dependencies#dependency-overrides
+
+dependency_overrides:
+  # Add any local overrides here if needed during development 
